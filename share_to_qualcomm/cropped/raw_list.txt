@@ -1,0 +1,4 @@
+/workspace/qairt/2.43.0.260128/examples/Models/InceptionV3/data/cropped/trash_bin.raw
+/workspace/qairt/2.43.0.260128/examples/Models/InceptionV3/data/cropped/plastic_cup.raw
+/workspace/qairt/2.43.0.260128/examples/Models/InceptionV3/data/cropped/notice_sign.raw
+/workspace/qairt/2.43.0.260128/examples/Models/InceptionV3/data/cropped/chairs.raw
